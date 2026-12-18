@@ -14,8 +14,8 @@
 -- 1. Does each transaction have a unique identifier?
 
 select count(*) as total_rows,
-count (transaction_id) AS non_null_ids,
-count (distinct transaction_id) AS unique_ids
+count (transaction_id) as non_null_ids,
+count (distinct transaction_id) as unique_ids
 from transactions;
 
 --Yes, both unique transaction id and total rows have same number of rows: 320.000
