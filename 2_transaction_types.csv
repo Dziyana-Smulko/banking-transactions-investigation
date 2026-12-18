@@ -1,0 +1,10 @@
+"transaction_type","transaction_volume_per_type","transaction_volume_overall","percentage_share"
+"card_payment",147959,320000,46.24
+"direct_debit",38139,320000,11.92
+"transfer_out",28897,320000,9.03
+"transfer_in",25464,320000,7.96
+"atm_withdrawal",22330,320000,6.98
+"salary",19124,320000,5.98
+"fee",19036,320000,5.95
+"interest",9694,320000,3.03
+"refund",9357,320000,2.92
